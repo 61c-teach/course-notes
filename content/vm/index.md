@@ -187,7 +187,7 @@ Each VPN maps to a PPN. Virtual pages and physical pages are the same size, so t
 :::
 
 * A virtual address is decomposed into a **virtual page number (VPN)** and a **page offset**. For a 32-bit virtual address with 4 KiB pages, the VPN is the upper 20 bits and the page offset is the lower 12 bits.
-* A physical address is decomposed into a **physical page number (PPN)** and a **page offset**. For a 48-bit physical address with 4 KiB pages, the PPN is the upper 28 bits and the page offset is the lower 12 bits.
+* A physical address is decomposed into a **physical page number (PPN)** and a **page offset**. For a 48-bit physical address with 4 KiB pages, the PPN is the upper 36 bits and the page offset is the lower 12 bits.
 * As shown in @fig-vpn-to-ppn, the address translation mechanism of virtual memory works regardless of whether physical memory is smaller _or_ larger than the virtual address space capacity.
 
 :::{hint} Quick Check
