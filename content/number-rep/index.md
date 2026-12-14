@@ -115,7 +115,7 @@ Revisit this explanation once you've read more about hexadecimal and binary in t
 
   `1111 1101 1011 0101 0001 0101`
 
-* These 32 bits are then grouped together into three groups of eight bits to represent the amount of red, green, and blue, respectively, in California Gold. These _RGB_ values are each on a scale of 0 to 255.
+* These 24 bits are then grouped together into three groups of eight bits to represent the amount of red, green, and blue, respectively, in California Gold. These _RGB_ values are each on a scale of 0 to 255.
   * Red: "Leftmost" byte, `0xFD` or `0b11111101` or 253.
   * Green: "Middle" byte, `0xB5` or `0b10110101` or 181.
   * Blue: "Rightmost" byte, `0x15` or `0b00010101` or 21.
